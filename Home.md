@@ -1,1 +1,2 @@
-Welcome to the voice-memos wiki!
+### Table of Contents:
+* [Running application locally](https://github.com/GoogleChrome/voice-memos/wiki/Running-application-locally.)
